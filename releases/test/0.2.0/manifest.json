@@ -1,0 +1,98 @@
+{
+  "format": "k3-vault-release-manifest/1",
+  "extension": "k3-vault",
+  "environment": "test",
+  "version": "0.2.0",
+  "commit": "5631915f32ee827b7961a060720db5264174a4a3",
+  "signer": "vault-release-test",
+  "package": {
+    "name": "k3-vault-test-0.2.0.zip",
+    "sha256": "21426692c292c8cb9abd685d99637b6b1ac6fad8ff281aea562d8cf41f675d8b"
+  },
+  "files": [
+    {
+      "path": "config.json",
+      "sha256": "74a19b211ea7c26f69633fa2386ca907da0a55db339cfc6e8af1dfa793fcac11"
+    },
+    {
+      "path": "icons/icon-128.png",
+      "sha256": "a8e8f3f2788cfcee788c6e0f9f0138127945b4edcbcab395443e4874bdafe7ba"
+    },
+    {
+      "path": "icons/icon-16.png",
+      "sha256": "541ebf0d051a912fdbac5d19dc8a64c02acc0d3a340ff82632a0f9db4a23f628"
+    },
+    {
+      "path": "icons/icon-32.png",
+      "sha256": "d1f2b80a054394b1d8260492428edd092388c6e8b716ebfd82e0fa9ded71f516"
+    },
+    {
+      "path": "icons/icon-48.png",
+      "sha256": "d135ca39a8d966ef38701e4a86776c19c4433f478f8a007869657199b345b5b9"
+    },
+    {
+      "path": "js/background.js",
+      "sha256": "353e4325c39d65a345e530006e1842891571b3d7727fe786411c70539ee77f32"
+    },
+    {
+      "path": "js/claims.js",
+      "sha256": "448f340d109bc15b15bff921e61fbe4401a1d09756b0a831ea547980328d306c"
+    },
+    {
+      "path": "js/config.js",
+      "sha256": "2f68e041b0b6f0d554d890468bcf4063850da65f59f35fd98ab37437e3657615"
+    },
+    {
+      "path": "js/core.js",
+      "sha256": "f1bd905808f0513e22ad2cfe330d2f3f1fc58f14ecd2ea70f88149ae9d621373"
+    },
+    {
+      "path": "js/ext.js",
+      "sha256": "7757e18a6b8c15d923b14b15520daf3115f1cc6b85053408b64613afebd63a6d"
+    },
+    {
+      "path": "js/install.js",
+      "sha256": "487054b9eb90d9ebab4a58bd226dff19ddaaebe6bf84cc93a180155233b1f527"
+    },
+    {
+      "path": "js/oauth.js",
+      "sha256": "b6f74f188bda8c08618028a6c729f95abee2088286afe4a2aa7fc592217d6a4f"
+    },
+    {
+      "path": "js/page.js",
+      "sha256": "de55fba6096344f26f1d5621d1bcad851923e0e5e5a43902dcdb8c231c054193"
+    },
+    {
+      "path": "js/pkce.js",
+      "sha256": "6b879e5d7b91b341adcf5770fd9ae12264c07223fa34505ac9c1e1fa629d1ac5"
+    },
+    {
+      "path": "js/redirect.js",
+      "sha256": "79648aa7a80cd367818976398840a00c4101729126c3c0064f1b108285292e5a"
+    },
+    {
+      "path": "js/session.js",
+      "sha256": "7216e28bc941c8abf019b85b32c4dd406b8985afd334274df97eb8616d2734b9"
+    },
+    {
+      "path": "manifest.json",
+      "sha256": "930a8340e943a734cc195650224ee814e2edfc131c2d7b7f0abee3baa714dd73"
+    },
+    {
+      "path": "pkg/k3_core_wasm.js",
+      "sha256": "4d61416b2e034545dcfff8f43bc64290d0a5c9e378aee7860af036d692f72ce4"
+    },
+    {
+      "path": "pkg/k3_core_wasm_bg.wasm",
+      "sha256": "d170ff3369ea4efd4cb35b67211721146fa373455f16de2fdd6f4c6a502247ae"
+    },
+    {
+      "path": "vault.css",
+      "sha256": "e81c02ef53883b388a023841d04fa8d5fe1e721091a620d40c726a613f21f4fe"
+    },
+    {
+      "path": "vault.html",
+      "sha256": "d2fb93ecd44bdbaced9fb549e3e5cfaa9a8a485672850f6e3a488605a4d7ad30"
+    }
+  ]
+}
